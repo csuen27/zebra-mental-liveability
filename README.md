@@ -10,7 +10,7 @@ This repository collects demonstrative and tutorial coding, as well as any post-
 > [!TIP]
 > **🔬 Commitment to Open Science**
 >
-> **HAITONG Lab** *(Health Associated Integrated Traverse of Nature and Geoscience, 海桐 · 自然与健康贯通科学实验室)* strives for the highest standards of rigour, precision, and craftsmanship in our research. However, with human limitations and heavy workloads, minor oversights can inevitably slip through. We use this open GitHub platform to share ongoing **Author Corrections** and transparently document the practical *"friction points"* encountered in our work—inviting readers to discuss, critique, and help us improve.
+> **HAITONG Lab** *(Health Associated Integrated Traverse of Nature and Geoscience)* (海桐·自然与健康贯通科学实验室) strives for the highest standards of rigour, precision, and craftsmanship in our research. However, with human limitations and heavy workloads, minor oversights can inevitably slip through. We use this open GitHub platform to share ongoing **Author Corrections** and transparently document the practical *"friction points"* encountered in our work—inviting readers to discuss, critique, and help us improve.
 
 ---
 

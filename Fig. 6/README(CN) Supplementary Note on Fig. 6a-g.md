@@ -1,6 +1,6 @@
 # Fig. 6 补充说明：空间聚合、数值取整与差额分配
 
-> [English Version](https://github.com/csuen27/zebra-mental-liveability/blob/main/Fig.%206/README%20Supplementary%20Note%20on%20Fig.%206.md) | 中文版
+> [English Version](https://github.com/csuen27/zebra-mental-liveability/blob/main/Fig.%206/README%20Supplementary%20Note%20on%20Fig.%206a-g.md) | 中文版
 
 细心的读者在核对正文 Fig. 6 中的数值标签与 Source Data 时，可能会注意到部分统计量之间存在细微差异。例如，正文报告的全国环境暴露相关净疾病负担为 **817,100 例**，而直接加总修订版 Fig. 6g（Author Corrected version）中各省级行政区的净疾病负担，可得到 **815,616 例**（取整后为 **815,600 例**），两者的相对差异约为 **0.18%**。这是为什么呢？
 

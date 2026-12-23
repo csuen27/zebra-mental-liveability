@@ -1,4 +1,5 @@
 # Supplementary Note on Fig. 6: Spatial Aggregation, Numerical Rounding, and Residual Allocation
+> English | [中文版](https://github.com/csuen27/zebra-mental-liveability/blob/main/Fig.%206/README%28CN%29%20Supplementary%20Note%20on%20Fig.%206.md)
 
 Careful readers cross-checking the numerical labels in Fig. 6 against the Source Data may notice minor discrepancies among certain summary statistics. For example, while the main text reports a national net disease burden attributable to environmental exposure of 817,100 cases, directly summing the province-level net disease burdens from the revised Fig. 6g (Author Corrected version) yields 815,616 cases (815,600 after rounding)—a relative difference of approximately 0.18%. Why does this discrepancy occur?
 

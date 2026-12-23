@@ -9,7 +9,7 @@
 >
 > **Does this indicate a calculation error?**
 >
-> Not necessarily. This seemingly counterintuitive phenomenon can arise from the distributional properties of Monte Carlo simulations, spatial heterogeneity in population distribution, and the numerical rounding and spatial aggregation procedures applied to high-resolution gridded data.
+> Not really. This seemingly counterintuitive phenomenon can arise from the distributional properties of Monte Carlo simulations, spatial heterogeneity in population distribution, and the numerical rounding and spatial aggregation procedures applied to high-resolution gridded data.
 
 ### 1. A Notable Geographical Pattern
 

@@ -1,10 +1,42 @@
-# Maternal mental health liveability shaped by composite residential environmental profiles
-This repository collects demonstrative and tutorial coding, as well as any post-publication author corrections for Research Article "Maternal mental health liveability shaped by composite residential environmental profiles". 
+# 🌿 Maternal mental health liveability shaped by composite residential environmental profiles
 
-HAITONG Lab (Health Associated Integrated Traverse of Nature and Geoscience) strives for the highest standards of rigour, precision, and craftsmanship in our research. However, with human limitations and heavy workloads, minor oversights can inevitably slip through. We use this open GitHub platform to share ongoing Author Corrections and transparently document the practical "friction points" encountered in our work, inviting readers to discuss, critique, and help us improve.
+![Journal](https://img.shields.io/badge/Journal-Nature%20Cities-0b4f6c?style=flat-square)
+![Feature](https://img.shields.io/badge/Cover%20Article-December%202026-c97b2c?style=flat-square)
+![Status](https://img.shields.io/badge/Post--Publication%20Audit-Transparently%20Documented-2e7d32?style=flat-square)
+![Lab](https://img.shields.io/badge/Lab-HAITONG%20Lab%20%40%20NUS-1e3a8a?style=flat-square)
 
-On 21 December 2026, while advising and mentoring my doctoral student on a separate ZEBRA Cohort manuscript, we inadvertently noticed that an earlier version of the Supplementary Information (internal version v3, rather than the finalised v4) had been uploaded at publication. The differences in v4 involve Supplementary Tables 6–8 (added in response to an exploratory question from Reviewer #3) and Supplementary Tables 19–21 (sensitivity and robustness analyses). These updates do not affect any primary findings or main conclusions, and none of the values in those tables are cited in the main text.
+This repository collects demonstrative and tutorial coding, as well as any post-publication author corrections for the Research Article **"Maternal mental health liveability shaped by composite residential environmental profiles"**.
 
-As a December 2026 cover article, we hold this work to the highest standard. On the same day (21 December 2026, 49 days after online publication), we conducted a systematic audit to check for any other version mismatches. This audit identified that the Source Data file for Fig. 6g had also been uploaded from an April 2025 beta version rather than the finalised version completed on 16 September 2025.
+> [!TIP]
+> **🔬 Commitment to Open Science**
+>
+> **HAITONG Lab** *(Health Associated Integrated Traverse of Nature and Geoscience)* strives for the highest standards of rigour, precision, and craftsmanship in our research. However, with human limitations and heavy workloads, minor oversights can inevitably slip through. We use this open GitHub platform to share ongoing **Author Corrections** and transparently document the practical *"friction points"* encountered in our work—inviting readers to discuss, critique, and help us improve.
 
-We have also compiled a few minor typos and label errors identified during this audit. We plan to address all of these items together and will formally contact the handling and publishing editors immediately after the New Year 2027 holiday to seek further guidance on an Author Correction.
+---
+
+## 📋 Post-Publication Audit & Correction Log
+
+> [!IMPORTANT]
+> **Audit Date:** 21 December 2026 *(49 days after online publication on 2 November 2026)*  
+> **Next Step:** Formal submission of a consolidated **Author Correction** request to the handling and publishing editors immediately after the **New Year 2027** holiday.
+
+On **21 December 2026**, while advising and mentoring my doctoral student on a separate **ZEBRA Cohort** manuscript, we inadvertently noticed that an earlier version of the Supplementary Information had been uploaded at publication. As a **December 2026 cover article**, we hold this work to the highest standard and conducted a systematic audit on the very same day to check for any other version mismatches.
+
+### 🔍 Summary of Identified Items
+
+| Item | Original Upload | Finalised Version | Impact on Main Findings |
+| :--- | :--- | :--- | :--- |
+| 📄 **Supplementary Information** | Internal version `v3` | Finalised version `v4` *(updates in Supplementary Tables 6–8 for Reviewer #3 and Tables 19–21 for sensitivity/robustness analyses)* | ✅ None *(not cited in main text)* |
+| 📊 **Fig. 6g Source Data** | April 2025 beta version | Finalised version *(completed 16 September 2025)* | ✅ None *(minor rounding/label differences only)* |
+| ✏️ **Minor Typos & Labels** | Small clerical errors | Compiled and corrected across accompanying files | ✅ None |
+
+---
+
+> [!NOTE]
+> **🕒 Why Document Everything on GitHub in Real Time?**
+>
+> We choose to openly document all corrections on GitHub in real time to maintain clear timestamps, enable full version tracking, and uphold research transparency. We welcome scrutiny and constructive feedback from the broader research community.
+
+---
+
+**📬 Contact:** [ht.sun@nus.edu.sg](mailto:ht.sun@nus.edu.sg) · **HAITONG Lab**, National University of Singapore

@@ -1,4 +1,5 @@
 # Fig. 6b–d 补充说明
+> [English Version](README%20Supplementary%20Note%20on%20Fig.%206b-d.md) | 中文版
 
 ## 为什么部分城市的平均估计值超过了 95% 不确定区间的上限？
 

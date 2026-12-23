@@ -1,2 +1,10 @@
 # Maternal mental health liveability shaped by composite residential environmental profiles
 This repository collects demonstrative and tutorial coding, as well as any post-publication author corrections for Research Article "Maternal mental health liveability shaped by composite residential environmental profiles". 
+
+HAITONG Lab (Health Associated Integrated Traverse of Nature and Geoscience) strives for the highest standards of rigour, precision, and craftsmanship in our research. However, with human limitations and heavy workloads, minor oversights can inevitably slip through. We use this open GitHub platform to share ongoing Author Corrections and transparently document the practical "friction points" encountered in our work, inviting readers to discuss, critique, and help us improve.
+
+On 21 December 2026, while advising and mentoring my doctoral student on a separate ZEBRA Cohort manuscript, we inadvertently noticed that an earlier version of the Supplementary Information (internal version v3, rather than the finalised v4) had been uploaded at publication. The differences in v4 involve Supplementary Tables 6–8 (added in response to an exploratory question from Reviewer #3) and Supplementary Tables 19–21 (sensitivity and robustness analyses). These updates do not affect any primary findings or main conclusions, and none of the values in those tables are cited in the main text.
+
+As a December 2026 cover article, we hold this work to the highest standard. On the same day (21 December 2026, 49 days after online publication), we conducted a systematic audit to check for any other version mismatches. This audit identified that the Source Data file for Fig. 6g had also been uploaded from an April 2025 beta version rather than the finalised version completed on 16 September 2025.
+
+We have also compiled a few minor typos and label errors identified during this audit. We plan to address all of these items together and will formally contact the handling and publishing editors immediately after the New Year 2027 holiday to seek further guidance on an Author Correction.

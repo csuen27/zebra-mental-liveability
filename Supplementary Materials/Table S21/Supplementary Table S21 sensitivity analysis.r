@@ -15,7 +15,7 @@ meta.pm.amds <- metagen(
   seTE = seTE,
   comb.fixed = FALSE,
   comb.random = TRUE,
-  method.tau = "DL",
+  method.tau = "HS",
   hakn = FALSE,
   prediction = FALSE,
   sm = "RR"
@@ -34,7 +34,7 @@ meta.pm.amds <- metagen(
   seTE = seTE,
   comb.fixed = FALSE,
   comb.random = TRUE,
-  method.tau = "DL",
+  method.tau = "HS",
   hakn = FALSE,
   prediction = FALSE,
   sm = "RR"
@@ -53,7 +53,7 @@ meta.pm.amds <- metagen(
   seTE = seTE,
   comb.fixed = FALSE,
   comb.random = TRUE,
-  method.tau = "DL",
+  method.tau = "HS",
   hakn = FALSE,
   prediction = FALSE,
   sm = "RR"
@@ -72,7 +72,7 @@ meta.pm.amds <- metagen(
   seTE = seTE,
   comb.fixed = FALSE,
   comb.random = TRUE,
-  method.tau = "DL",
+  method.tau = "HS",
   hakn = FALSE,
   prediction = FALSE,
   sm = "RR"
@@ -91,7 +91,7 @@ meta.pm.amds <- metagen(
   seTE = seTE,
   comb.fixed = FALSE,
   comb.random = TRUE,
-  method.tau = "DL",
+  method.tau = "HS",
   hakn = FALSE,
   prediction = FALSE,
   sm = "RR"
@@ -110,7 +110,7 @@ meta.pm.amds <- metagen(
   seTE = seTE,
   comb.fixed = FALSE,
   comb.random = TRUE,
-  method.tau = "DL",
+  method.tau = "HS",
   hakn = FALSE,
   prediction = FALSE,
   sm = "RR"

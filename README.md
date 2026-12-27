@@ -40,3 +40,18 @@ On **21 December 2026**, while advising and mentoring my doctoral student on a s
 ---
 
 **📬 Contact:** [ht.sun@nus.edu.sg](mailto:ht.sun@nus.edu.sg) · **HAITONG Lab**, National University of Singapore
+
+---
+
+## 🏆 Nature Cities | December 2026 Cover Story
+
+<p align="center">
+  <img
+    src="https://raw.githubusercontent.com/csuen27/zebra-mental-liveability/main/Nature%20Cities%20December%202026%20coverstory.png"
+    alt="Nature Cities December 2026 Cover Story"
+    width="85%">
+</p>
+
+<p align="center">
+  <em>Featured as a December 2026 cover story in Nature Cities.</em>
+</p>

@@ -1,5 +1,6 @@
 
-# 📊 Fig. 6 | Supplementary Documentation and Technical Notes
+# 📊 Supplementary Documentation and Technical Notes for Fig. 6
+### Monte Carlo Simulation, Spatial Aggregation, Numerical Rounding, and Residual Allocation
 
 ![Journal](https://img.shields.io/badge/Journal-Nature%20Cities-0b4f6c?style=flat-square)
 ![Figure](https://img.shields.io/badge/Figure-6-547a91?style=flat-square)
